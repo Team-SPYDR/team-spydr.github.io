@@ -1,0 +1,32 @@
+---
+import '../styles/main.scss';
+import {Content as Main} from '../components/main.md';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Team SPYDR</title>
+		
+	</head>
+	<body>
+		<div class="container">
+		  	<div class="header">
+		  		<div class="icon">
+					<img src="/favicon.svg">
+				</div>
+		  		<div class="title">
+					<h1>Team SPYDR</h1>
+				</div>
+		  	</div>
+		  	<div class="content">
+				<Main />
+			</div>
+		  	<div class="footer"></div>
+		</div>
+	</body>
+</html>
