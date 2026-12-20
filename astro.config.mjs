@@ -5,4 +5,7 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
 	site: 'https://team-spydr.github.io',
 	base: '/',
+	build: {
+	  assets: "assets",
+	},
 });
